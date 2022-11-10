@@ -1,0 +1,11 @@
+logs/
+dist/
+npm-debug.log*
+node_modules/
+# macOS
+.DS_Store
+coverage/
+*.local
+.idea/
+*.log
+.env
