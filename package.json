@@ -1,0 +1,28 @@
+{
+  "name": "spectrapulse-studio",
+  "version": "0.1.0",
+  "description": "A solo toolkit to craft procedural spectrum narratives for experimental CLI runs.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "spectra-pulse": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "pulse": "node src/cli.js"
+  },
+  "keywords": [
+    "spectra",
+    "cli",
+    "random",
+    "personal-project"
+  ],
+  "author": "leo4devb",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16"
+  },
+  "dependencies": {
+    "commander": "^10.0.0"
+  }
+}
