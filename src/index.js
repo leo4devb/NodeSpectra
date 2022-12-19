@@ -1,17 +1,5 @@
 import { buildTraitBundle } from "./utils/traitMixer.js";
-
-const profiles = {
-  twilight: {
-    mood: "cool dawn",
-    depth: "soft shimmer",
-    base: "violet pulse"
-  },
-  ember: {
-    mood: "slow burn",
-    depth: "crackle",
-    base: "molten orange"
-  }
-};
+import { profiles } from "./config/profiles.js";
 
 /**
  * Build a simple pulse descriptor that mixes deterministic metadata with mild randomness.
