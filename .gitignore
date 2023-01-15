@@ -1,11 +1,12 @@
-logs/
-dist/
-npm-debug.log*
-node_modules/
-# macOS
-.DS_Store
-coverage/
-*.local
 .idea/
+.DS_Store
+node_modules/
+tmp/
+logs/
 *.log
 .env
+*.local
+coverage/
+dist/
+npm-debug.log*
+package-lock.json
